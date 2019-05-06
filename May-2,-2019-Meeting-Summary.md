@@ -15,3 +15,4 @@ Next steps:
 3) Blake will get data/layers on human population, stream species diversity (not sure these are available yet as they are part of ongoing work?), and areas where high future development is expected.
  
 4) Ailene will reach out to Phil about our progress and direction.
+5) Ailene will look into a shiny app...
