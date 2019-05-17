@@ -1,4 +1,4 @@
-Today we will discuss:
+**Today we will discuss:**
 
 1. Traffic model(s) - comparison of GLMM, traffic SEM, full SEM (Eric)
 2. Data/layers available - what we want vs what we have vs whats possible to get 
@@ -8,7 +8,8 @@ Today we will discuss:
 * eventually want map...
 4. Meeting with Phil next week (May 22, 11am)
 
-Ailene's notes from the meeting:
+**Ailene's notes from the meeting:**
+
 Nat, Eric, Blake, Emily and Ailene present.
 1. Traffic data remains elusive! We may resort to the full SEM, barring a major advance or change. We discussed options of using population data directly instead, assuming that it should be correlated with traffic. A longer-term goal that may yield improved traffic estimates would be modelling traffic via a network model. Ailene will talk to Marina Alberti, John Marzluff and/or Carl Bergstrom about traffic data and network modelling. 
 2. Nat updated us on the latest findings about chemical signatures of the toxins at play. He said the chemical signature lines up well spatially with mapping in Feist et al. 
