@@ -8,3 +8,10 @@ Today we will discuss:
 * conservation versus restoration sites
 * eventually want map...
 4. Meeting with Phil next week (May 22, 11am)
+
+Ailene's notes from the meeting:
+1. Traffic data remains elusive! We may resort to the full SEM, barring a major advance or change. We discussed options of using population data directly instead, assuming that it should be correlated with traffic. A longer-term goal that may yield improved traffic estimates would be modelling traffic via a network model. Ailene will talk to Marina Alberti, John Marzluff and/or Carl Bergstrom about traffic data and network modelling. 
+2. Nat updated us on the latest findings about chemical signatures of the toxins at play. He said the chemical signature lines up well spatially with mapping in Feist et al. 
+3. We will make a "wish list" slide for Nat- what data would we ideally have to do this work better: So far:
+* Detailed traffic data
+* Detailed coho abundance and age-structure data (including adult and juvenile abundance, with hatchery vs wild status known, and straying rate, ideally at the sub-population scale).
