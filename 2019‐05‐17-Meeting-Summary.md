@@ -20,7 +20,7 @@ Nat, Eric, Blake, Emily and Ailene present.
     * Spawner escapement
     * Spawner age composition (jack/age-3)
     * Spawner hatchery/wild composition
-    * Spawning habitat area or length
+    * Spawning habitat area or length (only required if multiple [sub]populations are modeled)
     * Harvest rates
     * (optional) Smolt abundance
     * (optional) Straying rates among subpopulations
