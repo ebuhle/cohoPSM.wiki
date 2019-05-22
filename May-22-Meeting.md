@@ -8,6 +8,8 @@ Questions and Updates for Phil
 
 2. The model underlying app
 - Eric 
-- Traffic vs full SEM
+- Full SEM vs reduced roads + traffic SEM vs traffic-only GLMM
+- Potential for improved estimates of traffic volume (Puget Sound Regional Council network model?)
+- Potential for direct estimates of water-quality features from Ecotox group (future)
 
 3. Timeline and next steps: What does TNC need and when
